@@ -5,4 +5,4 @@
 - POST https://dummyjson.com/recipes/add: adds a dish (practice API, not really saved)
 
 ## Live site
-[Recipe box](https://username.github.io/recipe-box/)
+https://zenspace-dev.github.io/recipe-box/
